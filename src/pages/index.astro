@@ -1,12 +1,31 @@
 ---
 
 import BaseLayout from '../layouts/BaseLayout.astro';
-
+import LearningByDoing from '../components/LearningByDoing.astro';
 
 ---
 
-<BaseLayout title="Accueil">
-	<h1>Mon grand titre test</h1>
-	<h2>Titre secondaire test</h2>
-	<p>paragraphe test</p>
+<BaseLayout title="Accueil" description="page d'accueil du site">
+	<LearningByDoing />
+	<h1>L'équilibre ikigaï pro - ikigaï privé</h1>
+
+	
+
+	<h2>Financement participatif</h2>
+	<p>Si vous avez envie d'aider un projet atypique, c'est ici : <a href="https://fr.ulule.com/ureic/" target="_blank">Financement participatif</a></p>
+	
 </BaseLayout>
+
+<style>
+	@layer page {
+		.learningbydoingagile {
+			background-color: var(--color-bg-surface);
+			padding: var(--space-sm);
+			margin: var(--space-lg) auto;
+			h2 {
+				font-size : 1rem;
+				margin: 0;
+			}
+		}
+	}
+</style>
